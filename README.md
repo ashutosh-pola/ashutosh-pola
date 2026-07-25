@@ -17,8 +17,7 @@ I'm a student passionate about **electronics, embedded systems, and programming*
 * PCB design
 * Git & GitHub
 
-## 🛠️ Tools & Technologies
-
+## Tools
 * C
 * Arduino
 * Raspberry Pi Pico
@@ -26,7 +25,7 @@ I'm a student passionate about **electronics, embedded systems, and programming*
 * KiCad
 * Fusion360
   
-## 🎯 Goals
+## Goals
 
 * Build increasingly complex embedded systems
 * Design professional-quality PCBs
